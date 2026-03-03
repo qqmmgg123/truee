@@ -3,7 +3,7 @@ export default function Home() {
   return (
     <div className="min-h-screen flex flex-col items-center justify-center bg-white dark:bg-gray-900">
       <header className="w-full py-8 flex flex-col items-center">
-        <h1 className="text-4xl font-bold mb-6 text-gray-900 dark:text-white">生命观</h1>
+        <h1 className="text-4xl font-bold mb-6 text-gray-900 dark:text-white">真</h1>
         <nav>
           <ul className="flex gap-8 text-lg font-medium">
             <li>
